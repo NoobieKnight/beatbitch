@@ -1,7 +1,8 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/l10n/enum_labels.dart';
 import 'package:beat_bitch/models/hold_move.dart';
 import 'package:beat_bitch/models/session.dart';
@@ -28,7 +29,7 @@ List<double> levelLineYs(WidgetTester tester) => [
     ]..sort();
 
 Widget wrap(Widget child) => MaterialApp(
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      localizationsDelegates: kLocalizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       locale: const Locale('fr'),
       home: Scaffold(body: SizedBox(width: 400, height: 160, child: child)),

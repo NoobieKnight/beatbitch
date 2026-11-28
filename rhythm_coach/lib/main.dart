@@ -1,14 +1,14 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'career/services/coach_loader.dart';
 import 'career/services/coach_service.dart';
 import 'career/services/milestone_service.dart';
 import 'l10n/app_localizations.dart';
+import 'l10n/localizations_delegates.dart';
 import 'screens/mode_selection_screen.dart';
 import 'services/adult_consent_service.dart';
 import 'services/coach_phrases_loader.dart';
@@ -93,12 +93,7 @@ class RhythmCoachApp extends StatelessWidget {
           theme: AppTheme.build(),
           locale: LocaleService.instance.current,
           supportedLocales: kSupportedLocales,
-          localizationsDelegates: const [
-            AppLocalizations.delegate,
-            GlobalMaterialLocalizations.delegate,
-            GlobalWidgetsLocalizations.delegate,
-            GlobalCupertinoLocalizations.delegate,
-          ],
+          localizationsDelegates: kLocalizationsDelegates,
           home: const ModeSelectionScreen(),
         );
       },

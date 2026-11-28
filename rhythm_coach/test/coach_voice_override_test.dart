@@ -1,11 +1,12 @@
 import 'package:beat_bitch/career/models/coach.dart';
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/services/coach_phrases_loader.dart';
 import 'package:beat_bitch/services/locale_service.dart';
 import 'package:beat_bitch/services/tts_service.dart';
 import 'package:beat_bitch/services/user_profile_service.dart';
 import 'package:beat_bitch/widgets/coach_voice_section.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -157,7 +158,7 @@ void main() {
     await tester.pumpWidget(
       MaterialApp(
         locale: LocaleService.instance.current,
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        localizationsDelegates: kLocalizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         home: Scaffold(
           body: CoachVoiceSection(

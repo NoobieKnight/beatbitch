@@ -1,13 +1,14 @@
 import 'dart:io';
 
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/models/badge.dart';
 import 'package:beat_bitch/screens/profile_screen.dart';
 import 'package:beat_bitch/screens/session_screen.dart';
 import 'package:beat_bitch/services/badge_service.dart';
 import 'package:beat_bitch/theme/app_theme.dart';
 import 'package:beat_bitch/widgets/badge_emblem.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -15,7 +16,7 @@ const _ringKey = ValueKey('badge-emblem-ring');
 
 Widget _host(Widget child, {Locale locale = const Locale('fr')}) => MaterialApp(
       locale: locale,
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      localizationsDelegates: kLocalizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       home: Scaffold(body: Center(child: child)),
     );

@@ -1,9 +1,10 @@
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/models/session.dart';
 import 'package:beat_bitch/models/session_step.dart';
 import 'package:beat_bitch/services/beep_engine.dart';
 import 'package:beat_bitch/widgets/movement_animation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// Verrouille le comportement de l'étape 2 du chantier aimant : sous une
@@ -27,7 +28,7 @@ void main() {
       ); // anchor: none, ratio: 1 par défaut — seul le BPM varie ici.
 
       await tester.pumpWidget(MaterialApp(
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        localizationsDelegates: kLocalizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         home: Scaffold(
           body: MovementAnimation(

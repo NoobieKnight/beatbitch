@@ -3,3 +3,6 @@ template-arb-file: app_fr.arb
 output-localization-file: app_localizations.dart
 output-class: AppLocalizations
 nullable-getter: false
+# gen-l10n (Flutter 3.50) référence encore les délégués dépréciés de
+# flutter_localizations ; on masque l'avertissement dans le fichier généré.
+header: "// ignore_for_file: deprecated_member_use"

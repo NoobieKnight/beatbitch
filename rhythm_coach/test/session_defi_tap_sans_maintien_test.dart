@@ -2,6 +2,7 @@ import 'package:beat_bitch/career/models/challenge.dart';
 import 'package:beat_bitch/career/services/debug_settings_service.dart';
 import 'package:beat_bitch/controllers/session_controller.dart';
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/models/session.dart';
 import 'package:beat_bitch/models/session_step.dart';
 import 'package:beat_bitch/screens/session_screen.dart';
@@ -11,7 +12,7 @@ import 'package:beat_bitch/services/capability_axis.dart';
 import 'package:beat_bitch/services/punishment_loader.dart';
 import 'package:beat_bitch/services/random_comments_loader.dart';
 import 'package:beat_bitch/services/tts_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
@@ -171,7 +172,7 @@ Future<void> _dispose(WidgetTester tester) async {
 
 Widget _host() => MaterialApp(
       locale: const Locale('fr'),
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      localizationsDelegates: kLocalizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       home: SessionScreen(
         session: _session,

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../career/models/coach.dart';
 import '../career/widgets/coach_portrait.dart';

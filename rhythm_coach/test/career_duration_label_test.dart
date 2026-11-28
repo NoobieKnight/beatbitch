@@ -1,9 +1,10 @@
 import 'package:beat_bitch/career/models/session_length_choice.dart';
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/l10n/enum_labels.dart';
 import 'package:beat_bitch/l10n/format_helpers.dart';
 import 'package:beat_bitch/theme/app_theme.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// La durée annoncée au moment du choix ne doit pas promettre un chiffre
@@ -37,7 +38,7 @@ void main() {
 
   Widget host(Locale locale, String Function(BuildContext) f) => MaterialApp(
         locale: locale,
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        localizationsDelegates: kLocalizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         home: Scaffold(
           body: ListView(
