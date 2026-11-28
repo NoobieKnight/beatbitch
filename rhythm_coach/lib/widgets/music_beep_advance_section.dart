@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../career/services/debug_settings_service.dart';
 import '../controllers/session_controller.dart';

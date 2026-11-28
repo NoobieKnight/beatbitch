@@ -4,6 +4,7 @@ import 'package:beat_bitch/career/models/level_milestone.dart';
 import 'package:beat_bitch/career/models/unlock_key.dart';
 import 'package:beat_bitch/controllers/session_controller.dart';
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/main.dart' show milestoneService;
 import 'package:beat_bitch/models/punishment.dart';
 import 'package:beat_bitch/models/session.dart';
@@ -18,7 +19,7 @@ import 'package:beat_bitch/services/random_comments_loader.dart';
 import 'package:beat_bitch/services/tts_service.dart';
 import 'package:beat_bitch/widgets/play_once_image.dart';
 import 'package:beat_bitch/widgets/session_background.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
@@ -281,7 +282,7 @@ Future<void> _unmount(WidgetTester tester) async {
 Widget _app(Widget home) => DefaultAssetBundle(
       bundle: _SilentBackgroundsBundle(),
       child: MaterialApp(
-        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        localizationsDelegates: kLocalizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         home: home,
       ),

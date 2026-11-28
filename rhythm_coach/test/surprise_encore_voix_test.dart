@@ -4,6 +4,7 @@ import 'package:beat_bitch/career/models/coach_catalog.dart';
 import 'package:beat_bitch/career/services/coach_loader.dart';
 import 'package:beat_bitch/controllers/session_controller.dart';
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/main.dart' show coachService;
 import 'package:beat_bitch/screens/session_screen.dart';
 import 'package:beat_bitch/services/ambience_engine.dart';
@@ -11,7 +12,7 @@ import 'package:beat_bitch/services/beep_engine.dart';
 import 'package:beat_bitch/services/coach_phrases_loader.dart';
 import 'package:beat_bitch/services/surprise_router.dart';
 import 'package:beat_bitch/services/tts_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
@@ -118,7 +119,7 @@ void main() {
     final tts = _VoiceTts();
     late BuildContext launcher;
     await tester.pumpWidget(MaterialApp(
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      localizationsDelegates: kLocalizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       home: Builder(builder: (context) {
         launcher = context;

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -10,6 +10,7 @@ import 'package:beat_bitch/career/screens/custom_coach_picker_screen.dart';
 import 'package:beat_bitch/career/services/coach_service.dart';
 import 'package:beat_bitch/career/widgets/limited_time_coach_banner.dart';
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/services/tts_service.dart';
 import 'package:beat_bitch/services/user_profile_service.dart';
 
@@ -22,7 +23,7 @@ List<Coach> get _permanent =>
 
 Widget _host(Widget screen) => MaterialApp(
       locale: const Locale('fr'),
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      localizationsDelegates: kLocalizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       home: screen,
     );

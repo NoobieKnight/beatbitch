@@ -1,7 +1,8 @@
 import 'package:beat_bitch/l10n/app_localizations.dart';
+import 'package:beat_bitch/l10n/localizations_delegates.dart';
 import 'package:beat_bitch/models/posture.dart';
 import 'package:beat_bitch/widgets/posture_indicator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 /// Smoke test de l'indicateur de posture (issue #77) : chaque pose construit
@@ -9,7 +10,7 @@ import 'package:flutter_test/flutter_test.dart';
 /// (`CustomPaint` peint dans le pump).
 Widget _host(Posture pose, {Locale locale = const Locale('fr')}) => MaterialApp(
       locale: locale,
-      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      localizationsDelegates: kLocalizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       home: Scaffold(body: Center(child: PostureIndicator(pose: pose))),
     );

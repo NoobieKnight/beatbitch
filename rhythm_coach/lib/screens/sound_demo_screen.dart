@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart' show kDebugMode;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../career/screens/career_scenario_debug_screen.dart';
 import '../career/services/debug_settings_service.dart';
